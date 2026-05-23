@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Countdown Timer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Countdown Timer</h1>
+    <p class="subtitle">Choose a future date and time to count down from now.</p>
+
+    <section class="controls" aria-label="Countdown controls">
+      <div class="field">
+        <label for="dateInput">Date (MM/DD/YYYY)</label>
+        <input id="dateInput" type="date" required />
+      </div>
+
+      <div class="field">
+        <label for="timeInput">Time (HH:MM AM/PM)</label>
+        <input id="timeInput" type="time" step="60" required />
+      </div>
+
+      <button id="startBtn" type="button">Start Countdown</button>
+    </section>
+
+    <section class="summary" aria-live="polite">
+      <p>Selected: <span id="selectedDateTime">--/--/---- --:-- --</span></p>
+      <p id="message" class="message"></p>
+    </section>
+
+    <section class="countdown" aria-label="Countdown display">
+      <p id="countdownOutput">00d 00h 00m 00s</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
